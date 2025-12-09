@@ -167,6 +167,302 @@ Check pada kolom Menu Download dengan nama Reverse Logistics, pilih data yang pa
 
 [link](#a.-status-uploading)
 
+
+## API DOCS - Melody
+
+### Insurance - postInsuranceCustomer
+
+#### **Insurance Customer**
+
+---
+
+| **API Name** | Insurance Customer | 
+|--|:--|
+| **Method** | Post |
+| **URL** | http://10.170.3.32:8087/api/insurance_customer |
+
+---
+
+#### **Description**
+
+<p align="justify">
+
+Digunakan untuk menampilkan harga insurance.
+
+</p>
+
+---
+
+#### **Headers**
+
+| Key | Value | Description |
+|--|:--|--|
+| Postman-Token | <calculated when request is sent> |  |
+| Content-Type | application/json |  |
+| Content-Length | <calculated when request is sent> |  |
+| Host | <calculated when request is sent> |  |
+| User-Agent | PostmanRuntime/7.29.2 |  |
+| Accept | */* |  |
+| Accept-Encoding | gzip, deflate, br |  |
+| Connection | keep-alive |  |
+
+> ***Note:***
+> _1. -_
+
+---
+
+#### **Body Params**
+
+| Field | Type | Default Value | Mandatory | Description | 
+|--|--|--|--|--|
+|  |  |  |  |  |
+
+> ***Note:***
+> _1. -_
+
+---
+
+#### **Query Params**
+
+| Key | Type | Default Value | Description | 
+|--|--|--|--|
+|  |  |  |  |
+
+> ***Note:***
+> _1. -_
+
+---
+
+#### **Body**
+
+```
+{
+    "cmdm_code": "1000003099",
+    "harga_barang": 100000000,
+    "kategori_barang": "DOC"
+}
+```
+
+---
+
+#### **Example**
+<details><summary><b>Body or URL</b></summary>
+
+```
+
+```
+
+</details> 
+
+<br>
+
+**Response Success**
+
+```
+{
+    "response_status": {
+        "status": "200 OK",
+        "info": "Success Get Insurance Customer From 1000003099"
+    },
+    "insurance_fee": 200000.0,
+    "min_coverage": "0",
+    "max_coverage": 100000000,
+    "value_coverage": 100000000,
+    "mandatory_insurance_flag": true
+}
+```
+Result: 200 (OK)
+
+<br>
+
+**Response Failed**
+```
+{
+    "response_status": {
+        "status": "404 NOT_FOUND",
+        "info": "Insurance Customer Not Found For CMDM RANDOM and category DOC"
+    }
+}
+```
+Result: 404 (NOT_FOUND)
+
+> ***Note:***
+> _Nilai CMDM belum di setting harga insurance._
+
+<br>
+
+```
+
+```
+Result: [Note (Bad Request)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/References/API-Responses-Code)
+
+---
+
+#### **Success Response Params**
+
+| Field | Type | Description | 
+|--|--|--|
+|  |  |  |
+
+<BR>
+
+> ***Note:***
+> _1. -_
+> 
+
+---
+
+### **Insurance Billing - postInsuranceBilling**
+
+---
+
+| **API Name** | Insurance Billing | 
+|--|:--|
+| **Method** | Post |
+| **URL** | http://10.170.3.32:8087/api/insurance_billing |
+
+---
+
+#### **Description**
+
+<p align="justify">
+
+Digunkan untuk menampilkan harga insurance di billing.
+
+</p>
+
+---
+
+#### **Headers**
+
+| Key | Value | Description |
+|--|:--|--|
+| Postman-Token | <calculated when request is sent> |  |
+| Content-Type | application/json |  |
+| Content-Length | <calculated when request is sent> |  |
+| Host | <calculated when request is sent> |  |
+| User-Agent | PostmanRuntime/7.29.2 |  |
+| Accept | */* |  |
+| Accept-Encoding | gzip, deflate, br |  |
+| Connection | keep-alive |  |
+
+> ***Note:***
+> _1. -_
+
+---
+
+#### **Body Params**
+
+| Field | Type | Default Value | Mandatory | Description | 
+|--|--|--|--|--|
+|  |  |  |  |  |
+
+> ***Note:***
+> _1. -_
+
+---
+
+#### **Query Params**
+
+| Key | Type | Default Value | Description | 
+|--|--|--|--|
+|  |  |  |  |
+
+> ***Note:***
+> _1. -_
+
+---
+
+#### **Body**
+
+```
+{
+    "cmdm_code": "1000003099",
+    "harga_barang": 100000000,
+    "kategori_barang": "DOC"
+}
+```
+
+---
+
+#### **Example**
+<details><summary><b>Body or URL</b></summary>
+
+```
+
+```
+
+</details> 
+
+<br>
+
+**Response Success**
+
+```
+{
+    "response_status": {
+        "status": "200 OK",
+        "info": "Success Get Insurance Billing From 1000003099"
+    },
+    "insurance_fee": 200000.0,
+    "insurance_vendor_fee": 100000,
+    "min_coverage": "0",
+    "max_coverage": 100000000,
+    "value_coverage": 100000000,
+    "mandatory_insurance_flag": true
+}
+```
+Result: 200 (OK)
+
+<br>
+
+**Response Failed**
+```
+{
+    "response_status": {
+        "status": "404 NOT_FOUND",
+        "info": "Insurance Billing Not Found For CMDM RANDOM and category DOC"
+    }
+}
+```
+Result: 404 (NOT_FOUND)
+
+> ***Note:***
+> _Nilai CMDM belum di setting harga insurance._
+
+<br>
+
+```
+
+```
+Result: [Note (Bad Request)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/References/API-Responses-Code)
+
+---
+
+#### **Success Response Params**
+
+| Field | Type | Description | 
+|--|--|--|
+|  |  |  |
+
+<BR>
+
+> ***Note:***
+> _1. -_
+> 
+
+---
+
+
+
+
+
+
+
+
+
+
+
 ## Database Dictionary 
 #### **Pengenalan**
 Dokumen ini berisikan list database yang digunakan pada aplikasi Symfonia Pricing.
