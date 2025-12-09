@@ -579,7 +579,7 @@ paymentChannel,awb,payOD,deliveredDate,overdue
 
 ---
 
-### **c. Header**
+#### **c. Header**
 
 | Key          | Value            | Description                         |
 |--------------|------------------|-------------------------------------|
@@ -587,7 +587,7 @@ paymentChannel,awb,payOD,deliveredDate,overdue
 
 ---
 
-### **d. Query Params**
+#### **d. Query Params**
 
   | Field             | Type                           | Default Value                      | Description                    |
   |-------------------|--------------------------------|------------------------------------|--------------------------------|
