@@ -510,9 +510,9 @@ Result: [Note (Bad Request)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/Referenc
 
 ---
 
-### **b. Response**
+#### **b. Response**
 
-#### **Response Succes 1**
+##### **Response Succes 1**
 
 
 ```
@@ -568,7 +568,7 @@ Result: [Note (Bad Request)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/Referenc
 
 ---
 
-#### **Response Failed 1**
+##### **Response Failed 1**
 ```
 paymentChannel,awb,payOD,deliveredDate,overdue
 ```
