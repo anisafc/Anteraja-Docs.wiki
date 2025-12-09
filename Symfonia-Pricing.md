@@ -1,0 +1,178 @@
+# User Guide Docs **Symfonia Pricing**
+
+
+## **Gambaran Umum** 
+
+---
+<p align="justify">
+Untuk mengikuti pertumbuhan, Anteraja memiliki tim yang terdiri dari sales support untuk membantu proses onboarding pelanggan dan juga mengelola pembuatan master data di Symphonia untuk setiap pelanggan yang terdaftar secara manual.
+Anteraja adalah perusahaan yang menyediakan layanan logistik kepada pelanggan. Saat ini, Anteraja memiliki 4 segmentasi pelanggan :
+
+- Perusahaan (B2B)
+- UMKM (Sosio)
+- Pengumpul (B2B2C)
+- Ritel (C2C) 
+
+Tim Sales Support hanya terdiri dari beberapa orang dan dengan pesatnya pertumbuhan pengguna AnterAja, mereka menemukan bahwa proses manual memakan banyak waktu dan proses manual akan memiliki kemungkinan kesalahan manusia (ketidakkonsistenan data) saat membuat. Untuk mempercepat proses onboarding, sepertinya saat ini adalah waktu yang tepat untuk mengotomatisasi proses registrasi dan master data pelanggan di Symphonia Pricing.
+
+Setiap segmentasi pelanggan dipertahankan dan didaftarkan dalam sistem harga bernama Symphonia. Tujuan utama dari symphonia adalah untuk mendaftarkan customer master dan menyediakan konfigurasi yang berguna untuk menentukan harga dan discount yang akan didapat ketika customer melakukan pemesanan.
+
+Untuk mengakses Aplikasi Symfonia Pricing dapat mengunjungi:
+
+https://symfonia.anteraja.id/auth/login
+
+> _Tampilan halaman utama Symfonia Pricing ketika login ke Aplikasi_
+
+<img width="1500" height="620" alt="image" src="https://github.com/user-attachments/assets/6ac6d707-be43-4fc0-8593-5666dbeceb67" />
+
+</p>
+
+
+## **Target Audiens**
+---
+
+Dokumen ini ditujukan untuk dikonsumsi oleh pihak-pihak berikut:
+- Dev Manager
+- Project Manager
+- Product Owner
+- Finance 
+- Sales Support
+
+## **Fungsi Menu Aplikasi**
+---
+
+Pada aplikasi Symfonia Pricing terdapat banyak modul dengan fungsi masing-masing, berikut penjelasan setiap menunya.
+
+
+| **Menu Aplikasi**         | **Fungsi**                                                                                      	|
+|---------------------------|------------------------------------------------------------------------------------------------	|
+| **Bebas Ongkir**          |                                                                                            	|
+| BO Config                 | Melakukan konfigurasi Bebas Ongkir untuk customer berdasarkan Quotation type                      |
+| BO Rate                   | Melakukan konfigurasi Bebas Ongkir untuk customer berdasarkan coverage area                       |
+| **Product Matrix Management** | Melakukan konfigurasi product, service dan handling code untuk master Service Anteraja	|
+| **Product Structure Management** | Melakukan konfigurasi product service Anteraja                                          	|
+| **Quotation Management**  |                                                                                            	|
+| Create Quotation          | Untuk mengelola data yang diberikan pada pelanggan setelah adanya permintaan penawaran harga      |
+| Convert to Partner Price  | Melakukan convert data Quotation masuk ke menu partner price                                      |
+| **Service Agreement**     | Untuk mengelola data customer berupa form perjanjian kesepakatan harga secara digital, dan menaftarkan customer onboarding atau customer baru yang akan bekerja sama dengan Anteraja         	                                        |
+| **Partner Price**         | Untuk mengelola dan melakukan konfigurasi harga kesepakatan customer dengan Anteraja           	|
+| **Setting Template**      | Untuk menambahkan konfigurasi template untuk menentukan harga promo dan diskon untuk customer. 	|
+| **History Report**        | Untuk menampilkan seluruh data history report yang di download pada aplikasi Symfonia.         	|
+| **Check Pricing**         | Untuk melakukan check harga untuk setiap customer                                              	|
+| **Insurance**             |                                                                                                   |
+| Vendor                    | Master Data untuk melakukan konfigurasi setting harga insurance pada masing-masing vendor         |
+| Customer                  | Master Data untuk melakukan konfigurasi setting harga insurance pada masing-masing customer       |
+| **Master**                |                                                                                                   |
+| Price                     | Master Data untuk membuat harga pada template yang tersedia                                       |
+| Coverage                  | Master Data untuk melihat service coverage yang tersedia                                          |
+| **Rules for Surcharge**   | Master Data untuk mengelola setting rules untuk pengiriman berdasarkan surcharge                  |
+| **Master Coverage Additional** | Master Data untuk menambahkan data coverage berdasarkan origin dan destination               |
+| **Customer PayOD**        | Menampilkan data customer yang termasuk PayOD                                                     |
+| **Billing**               | Untuk melihat data tagihan partner                                                                |
+| **Promotion**             | Untuk menambahkan rencana promo yang akan digunakan                                               |
+| **Partner Branch**        | Untuk mengelola data partner branch                                                               |
+| **Big Seller Report**     | Untuk mengelola data big Seller Report                                                            |
+| **Report PayOD**          | Untuk mengelola data Report PayOD                                                                 |
+
+
+---
+
+## **Artikel Terkait**
+
+<br>
+
+> [Artikel](https://dev.azure.com/anteraja/Docs/_wiki/wikis/Docs.wiki/2923/User-Guide-Relate-Article)
+
+---
+
+## **Rekomendasi Konten**
+
+<br>
+
+> [Artikel](/Anteraja-Docs/Environment-IT-Dev-Anteraja/Template/Bahan-Template/Tampilan-apa-saja-yang-dapat-dilihat-oleh-user-superadmin?)
+
+----
+
+## Reverse Logistic
+
+### **Gambaran Umum**
+---
+
+Menu Reverse Logistic berfungsi untuk upload data pricing dari client dengan format excel. Sehingga user input data customer berdasarkan CMDM, Client Code, Code Origin Destination, Price dan Efective Date. Kemudian file excel diupload pada aplikasi sampai proses selesai. Setelah proses upload maka data akan diproses oleh ETL dan user menunggu status file yang terakhir di upload yaitu sukses atau gagal. 
+
+Untuk semua history upload akan masuk ke menu [History Report](/Anteraja-Docs/Enterprise-App-Dev/Finance-&-Acc-HC-Developer/Symfonia-Pricing/User-Guide-Docs/History-Report) dan jika data gagal, file dapat di download dengan informasi status "Information Failed" sehingga user harus melakukan proses upload ulang.
+
+> _Note :_
+> _1. Ketika 1 user masih melakukan upload dengan status "Uploading file" tetap disable._
+> _2. User dapat upload lagi ketika status sukses atau gagal._
+> _3. Ketika upload file .xlsx harus terdapat nama **"Reverse Logistics."**_
+
+### **Gambaran Fungsional**
+---
+Untuk mengakses menu ini yaitu klik menu **Reverse Logistic | Upload.**
+
+> _Tampilan dan penjelasan singkat tentang functional yang terdapat pada halaman utama Reverse Logistics Upload._
+
+<img width="1500" height="340" alt="image" src="https://github.com/user-attachments/assets/c65db130-9eda-45c6-abde-27df158c3bbd" />
+
+
+## **Petunjuk Penggunaan**
+### A. Upload Data Reverse
+---
+
+> _Halaman utama yang terdapat pada menu Reverse Upload._
+> _**Notes!** : Pastikan ketika akan upload file, status "Upload success atau failed"_
+
+<img width="1500" height="340" alt="image" src="https://github.com/user-attachments/assets/a8c3dfba-da2e-4395-96f6-a57d9696aaed" />
+
+<img width="548" height="103" alt="image" src="https://github.com/user-attachments/assets/baea0334-d5a3-4689-b450-81fc16b3ece6" />
+
+
+> _Template excel dan contoh pengisian file._
+
+1. Klik menu Upload.
+2. Download template .xlsx pada aplikasi.
+3. Setelah pengisian data sudah sesuai, klik button **Browse** dan pilih file pada PC.
+
+   > _Pastikan nama file dengan terdapat kata Reverse Logistics"_
+
+4. Klik button upload maka status akan berubah menjadi "Uploading File"
+
+   > _Kemudian data akan diproses pada ETL dan informasi sukses dan gagal akan ditampilkan pada status._
+
+### B. Keterangan Status Form Upload
+---
+
+#### a. Status Uploading
+
+Proses setelah melakukan upload file, setelah diproses oleh ETL akan menampilkan status sukses atau gagal.
+
+<img width="1379" height="300" alt="image" src="https://github.com/user-attachments/assets/580d17b1-c8df-43c6-97a6-d1f5d48cf966" />
+
+#### b. Status Sukses
+
+Jika status terakhir sukses maka data dapat dilakukan upload file kembali. 
+
+<img width="1382" height="260" alt="image" src="https://github.com/user-attachments/assets/f59a8e16-edd8-407c-8bb5-b34c35e75e85" />
+
+#### c. Status Gagal
+
+Jika proses status gagal, akan menampilkan status failed dan informasi untuk check pada menu history report.
+
+<img width="1380" height="241" alt="image" src="https://github.com/user-attachments/assets/b84fb6f4-5a27-4e06-8c81-d1acea42464f" />
+
+<img width="1526" height="790" alt="image" src="https://github.com/user-attachments/assets/dd97da96-df82-4130-befa-bb3abf6a9d4f" />
+
+Check pada kolom Menu Download dengan nama Reverse Logistics, pilih data yang paling terakhir dan download file excel maka status data yang gagal akan ditampilkan didalam file. 
+
+[link](#a.-status-uploading)
+
+
+<br>
+
+| Apps Name           | ...   |
+|---------------------|:------|
+| Application Version | 1.0.0 | 
+| Document Version    | 1.0.0 |
+
+---
