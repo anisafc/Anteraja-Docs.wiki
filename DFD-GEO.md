@@ -42,11 +42,6 @@ Berikut beberapa diagram yang telah digambarkan dan dibagi menjadi beberapa ting
 # Context 
 
 ## **DFD Context**
-
----
-
-## **DFD Context**
-
 ---
 
 <img width="1419" height="650" alt="image" src="https://github.com/user-attachments/assets/d79f7188-64df-42b8-a6d4-628bc1c307dd" />
