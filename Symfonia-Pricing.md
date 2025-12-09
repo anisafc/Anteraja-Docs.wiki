@@ -453,6 +453,153 @@ Result: [Note (Bad Request)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/Referenc
 
 ---
 
+###**Get Rates Reverse**
+---
+
+
+| Status API   | **Masih digunakan**                                                                 |
+|--|:--|
+| **API Name**     | Get Rates Reverse                                                               |
+| **Description**  | Berfungsi untuk Mendapatkan list harga dari reverse pricing                     |
+| **Method**       | GET                                                                             |
+| **URL**          | /api/v3/rates/reverse                                                           |
+
+---
+
+###**a. Request Body**
+
+```
+{
+    "calculation_type": "origin_destination_identifier",
+    "cmdm_code": "9700000002",
+    "params": {
+        "origin": "31.71.01",
+        "destination": "31.71.01",
+        "weight": 1000,
+        "order_date": "2022-01-01"
+    }
+}
+```
+
+> _Tidak menggunakan request body, data didapatkan berdasarkan params_
+
+- **Parameter Request Body**
+
+  | Field           | Type    | Mandatory | Description                                                            |
+  |-----------------|---------|-----------|------------------------------------------------------------------------|
+  |                 |         |           |                                                                        |
+
+
+
+  > _Note: -_
+
+
+<details><summary><b>Curl</b></summary>
+
+<br>
+
+```
+
+```
+
+</details> 
+
+<br>
+
+> _**Notes** : tidak ada informasi curl pada parameter ini_
+
+---
+
+###**b. Response**
+
+####**Response Succes 1**
+
+
+```
+{
+    "origin": "31.71.01",
+    "destination": "31.71.01",
+    "weight": 1000.0,
+    "services": [
+        {
+            "etd": "2-4",
+            "time_quantifier": "Day",
+            "product_name": "Anteraja Next Day",
+            "price": 7150,
+            "service_code": "ND",
+            "weight": 1.0
+        },
+        {
+            "etd": "2-4",
+            "time_quantifier": "Day",
+            "product_name": "Anteraja Regular",
+            "price": 5150,
+            "service_code": "REG",
+            "weight": 1.0
+        }
+    ]
+}
+```
+
+**Result: [200 (OK)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/References/API-Responses-Code)** 
+
+
+- **Parameter Response Success**
+
+  | Field           | Type    | Description                                                            |
+  |-----------------|---------|------------------------------------------------------------------------|
+  | origin          |         |                                                                       |
+  | destination     |         |                                                                       |
+  | weight          |         |                                                                       |
+  | services        |         |                                                                       |
+  | etd             |         |                                                                       |
+  | time_quantifier |         |                                                                       |
+  | product_name    |         |                                                                       |
+  | price           |         |                                                                       |
+  | service_code    |         |                                                                       |
+  | weight          |         |                                                                       |                                                                      
+
+
+> **Notes:**
+> Mendapatkan list harga untuk reverse pricing
+> - Untuk config pharma flag dapat harga dari table pvs_reverse_pricing
+> - Untuk config non pharma flag mendapatkan harga dari table pvs_reverse_pricing_b2b dan table pvs_rate_template dengan template_id > = **_AA_REVERSE_PRICING_V1_**
+> - **_Config pharma bisa dicek pada table pvs_client_config_addon kolom pharma_**
+
+---
+
+####**Response Failed 1**
+```
+paymentChannel,awb,payOD,deliveredDate,overdue
+```
+**Result: [200 (OK)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/References/API-Responses-Code)** 
+
+> **_Notes:_**
+> _Data transfer code tidak tersedia/kosong berdasarkan transfer code yang tidak terdapat isinya._
+
+---
+
+###**c. Header**
+
+| Key          | Value            | Description                         |
+|--------------|------------------|-------------------------------------|
+| Content-Type | application/json |                                     |
+
+---
+
+###**d. Query Params**
+
+  | Field             | Type                           | Default Value                      | Description                    |
+  |-------------------|--------------------------------|------------------------------------|--------------------------------|
+  | transferCode      | String                         | TR-10033949-002X9                  | Untuk mendapatkan data berdasarkan transfercode |
+
+  > ***Note:***
+  > - _Data yang diambil yaitu berdasarkan input data transfer code, kemudian akan menampilkan informasiberdasarkan data-data payment channel, awb, payOD, deliverydate dan overdue._
+  > - _Data transfer code dapat dilihat pada table ps_ar_satria field transfer_code._
+
+
+
+
 
 
 
