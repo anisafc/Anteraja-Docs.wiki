@@ -28,7 +28,7 @@ https://symfonia.anteraja.id/auth/login
 </p>
 
 
-## **Target Audiens**
+### **Target Audiens**
 ---
 
 Dokumen ini ditujukan untuk dikonsumsi oleh pihak-pihak berikut:
@@ -38,7 +38,7 @@ Dokumen ini ditujukan untuk dikonsumsi oleh pihak-pihak berikut:
 - Finance 
 - Sales Support
 
-## **Fungsi Menu Aplikasi**
+### **Fungsi Menu Aplikasi**
 ---
 
 Pada aplikasi Symfonia Pricing terdapat banyak modul dengan fungsi masing-masing, berikut penjelasan setiap menunya.
@@ -77,7 +77,7 @@ Pada aplikasi Symfonia Pricing terdapat banyak modul dengan fungsi masing-masing
 
 ---
 
-## **Artikel Terkait**
+### **Artikel Terkait**
 
 <br>
 
@@ -85,7 +85,7 @@ Pada aplikasi Symfonia Pricing terdapat banyak modul dengan fungsi masing-masing
 
 ---
 
-## **Rekomendasi Konten**
+### **Rekomendasi Konten**
 
 <br>
 
