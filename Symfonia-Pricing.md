@@ -453,7 +453,7 @@ Result: [Note (Bad Request)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/Referenc
 
 ---
 
-###**Get Rates Reverse**
+### **Get Rates Reverse**
 ---
 
 
@@ -466,7 +466,7 @@ Result: [Note (Bad Request)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/Referenc
 
 ---
 
-###**a. Request Body**
+#### **a. Request Body**
 
 ```
 {
@@ -510,9 +510,9 @@ Result: [Note (Bad Request)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/Referenc
 
 ---
 
-###**b. Response**
+### **b. Response**
 
-####**Response Succes 1**
+#### **Response Succes 1**
 
 
 ```
@@ -568,7 +568,7 @@ Result: [Note (Bad Request)](/Anteraja-Docs/Environment-IT-Dev-Anteraja/Referenc
 
 ---
 
-####**Response Failed 1**
+#### **Response Failed 1**
 ```
 paymentChannel,awb,payOD,deliveredDate,overdue
 ```
@@ -579,7 +579,7 @@ paymentChannel,awb,payOD,deliveredDate,overdue
 
 ---
 
-###**c. Header**
+### **c. Header**
 
 | Key          | Value            | Description                         |
 |--------------|------------------|-------------------------------------|
@@ -587,7 +587,7 @@ paymentChannel,awb,payOD,deliveredDate,overdue
 
 ---
 
-###**d. Query Params**
+### **d. Query Params**
 
   | Field             | Type                           | Default Value                      | Description                    |
   |-------------------|--------------------------------|------------------------------------|--------------------------------|
@@ -596,18 +596,6 @@ paymentChannel,awb,payOD,deliveredDate,overdue
   > ***Note:***
   > - _Data yang diambil yaitu berdasarkan input data transfer code, kemudian akan menampilkan informasiberdasarkan data-data payment channel, awb, payOD, deliverydate dan overdue._
   > - _Data transfer code dapat dilihat pada table ps_ar_satria field transfer_code._
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 ## Database Dictionary 
