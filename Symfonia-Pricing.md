@@ -167,6 +167,192 @@ Check pada kolom Menu Download dengan nama Reverse Logistics, pilih data yang pa
 
 [link](#a.-status-uploading)
 
+# Release Notes 
+
+---
+
+<br>
+
+<details><summary><b>
+Version 4.24.0 [BE] 
+</b></summary><br><p align="justify">
+
+**24 January 2024**
+
+- **Improvement**
+
+   > _There is no new improvement in this feature_
+	 
+  	   
+<br>
+
+- **What's New**
+ 
+   1. #266540
+
+      Description : Add Validation for Read API before HIT Create Config ond DOIT
+
+   2. #265463
+
+      Description : ( Tracing ) integrasi symfonia dan AMA Pro	  
+
+<br>
+
+- **Bug Fixes**
+
+   > _**There is no bug in this feature**_
+
+<br>
+
+- **List of Features Removed in this Version**
+
+  >_**There is no new feature are removed**_
+
+
+<br>
+</details>
+
+<br>
+
+
+
+<br>
+
+<details><summary><b>
+Version 4.23.0 [BE]
+</b></summary><br><p align="justify">
+
+**20 December 2023**
+
+- **Improvement**
+
+  1. #262529
+
+       | Before | Tidak otomatis update value client_code di tb_cod_config ketika ada Update Data service agreement | 
+       |--------|------------------------------------------------|
+       | After  | Client_code terupdate secara otomatis ketika terdapat perubahan di eb_customer |
+  
+<br>
+
+- **What's New**
+ 
+   1. #262689
+      
+	  Description : Add new field on Kafka Topic SYM_Customer
+
+
+   2. #262690
+
+      
+	  Description : Add new Validation for Sync data to DOIT   
+	  
+ 
+<br>
+
+- **Bug Fixes**
+  
+   > _**There is no bug in this feature**_
+
+
+<br>
+
+- **List of Features Removed in this Version**
+
+  >_**There is no new feature are removed**_
+
+
+<br>
+</details>
+
+<br>
+
+<br>
+
+<details><summary><b>
+Version 4.22.0 [BE]
+</b></summary><br><p align="justify">
+
+**6 Desember 2023**
+
+- **Improvement**
+
+  1. #256396
+
+       | Before | Import Suspend menggunakan Java                | 
+       |--------|------------------------------------------------|
+       | After  | Sales user bisa import data suspend |
+
+  2. #256397
+
+       | Before | Import White List menggunakan Java  | 
+       |--------|-------------------------------------------------------------------------------------------------------|
+       | After  | Sales user bisa import data Whitelist  |   
+
+  3. #256398
+
+       | Before | client_code generate diambil dari nama customer   | 
+       |--------|-------------------------------------------------------------------------------------------------------|
+       | After  | client_code generate menjadi sequence  |   
+
+  4. #260357
+
+       | Before | Masih bisa semua character untuk generate client code | 
+       |--------|-------------------------------------------------------------------------------------------------------|
+       | After  | Kombinasi Character & Angka saat generate Client Code jika Character dari Customer Name >= 4  |   
+
+  5. #261380
+
+       | Before | Masih bisa semua character untuk generate client code   | 
+       |--------|-------------------------------------------------------------------------------------------------------|
+       | After  | Kombinasi Character & Angka saat generate Client Code jika Character dari Customer Name >= 4  |   	   
+	   
+<br>
+
+- **What's New**
+ 
+   1. #256399
+      
+	  Description : Import data Ekspansi Master Coverage
+
+   2. #258488
+      
+	  Description : Sales user bisa download sample sebagai referensi untuk import data   
+	  
+   3. #258489
+      
+	  Description : Sales user bisa download sample sebagai referensi untuk import data  	  
+
+   4. #258490
+      
+	  Description : Sales user bisa download sample sebagai referensi untuk import data    
+
+   5. #258491
+      
+	  Description : Sales user bisa download sample sebagai referensi untuk import data 
+
+   6. #258492
+      
+	  Description : Sales user bisa download sample sebagai referensi untuk import data 
+
+	  
+	  
+<br>
+
+- **Bug Fixes**
+  
+   > _**There is no bug in this feature**_
+
+
+<br>
+
+- **List of Features Removed in this Version**
+
+  >_**There is no new feature are removed**_
+
+
+<br>
+</details>
+
 
 <br>
 
