@@ -167,7 +167,56 @@ Check pada kolom Menu Download dengan nama Reverse Logistics, pilih data yang pa
 
 [link](#a.-status-uploading)
 
-# Release Notes 
+## Database Dictionary 
+#### **Pengenalan**
+Dokumen ini berisikan list database yang digunakan pada aplikasi Symfonia Pricing.
+
+---
+
+#### **Target Audiens** 
+Dokumen ini ditujukan untuk dikonsumsi oleh pihak-pihak berikut: 
+- Dev Manager 
+- Project Manager
+- Product Owner
+
+---
+
+#### **Database List**
+
+
+| **Documentation** | Symfonia Pricing |
+|-------------------|---------|
+| **DBMS**          | PostgreSQL|
+| **Schema**        | Symfonia |
+| **Database**      | Symfonia |
+
+---
+
+#### **Modules**
+
+- [Symfonia Pricing](/Anteraja-Docs/Common-Service/Financial-Services/Symfonia-Pricing)
+- [Symfonia Pricing Dictionary Docs](/Anteraja-Docs/Common-Service/Financial-Services/Symfonia-Pricing/Database-Dictionary-Docs)
+
+---
+
+### **Table: app_config**
+
+Berikut adalah penjelasan untuk masing-masing field pada table ini.
+
+| No. | Key         | Column Name        | Data type     | Nullable | Default                                | Auto Increment | Remark | Description                           |
+|-----|-------------|--------------------|---------------|----------|----------------------------------------|----------------|--------|---------------------------------------|
+| 1   | Primary Key | id                 | bigserial     | v        | nextval('app_config_id_seq'::regclass) |                |        | Berisi id                             |
+| 2   |             | config_description | varchar(255)  |          |                                        |                |        | Berisi deskripsi config               |
+| 3   |             | config_name        | varchar(255)  |          |                                        |                |        | Berisi nama config                    |
+| 4   |             | config_value       | varchar(2000) |          |                                        |                |        | Berisi value config                   |
+| 5   |             | created_by         | varchar(255)  |          |                                        |                |        | Berisi pembuat (creator)              |
+| 6   |             | created_tm         | timestamp     |          |                                        |                |        | Berisi waktu pembuatan                |
+| 7   |             | modified_by        | varchar(255)  |          |                                        |                |        | Berisi perubah/modifikator (modifier) |
+| 8   |             | modified_tm        | timestamp     |          |                                        |                |        | Berisi waktu modifikasi               |
+
+
+
+## Release Notes 
 
 ---
 
@@ -211,10 +260,6 @@ Version 4.24.0 [BE]
 
 <br>
 </details>
-
-<br>
-
-
 
 <br>
 
@@ -266,7 +311,6 @@ Version 4.23.0 [BE]
 
 <br>
 
-<br>
 
 <details><summary><b>
 Version 4.22.0 [BE]
@@ -352,6 +396,7 @@ Version 4.22.0 [BE]
 
 <br>
 </details>
+
 
 
 <br>
